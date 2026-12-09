@@ -9,3 +9,4 @@
 | 2026-11-18 | `transformer-temp` | 变压器油温与负载（一阶热模型，含缺失与尖峰） | `datasets/transformer-temp/` |
 | 2026-11-25 | `motor-start-current` | 电机启动电流波形（直接启动，含直流偏置、缺失与尖峰） | `datasets/motor-start-current/` |
 | 2026-12-02 | `battery-soc` | 储能 SOC 充放电日曲线（功率积分，含缺失与尖峰） | `datasets/battery-soc/` |
+| 2026-12-09 | `ev-charging-load` | 电动汽车充电负荷（居民小区无序慢充，含缺失与尖峰） | `datasets/ev-charging-load/` |
