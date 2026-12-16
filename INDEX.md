@@ -10,3 +10,4 @@
 | 2026-11-25 | `motor-start-current` | 电机启动电流波形（直接启动，含直流偏置、缺失与尖峰） | `datasets/motor-start-current/` |
 | 2026-12-02 | `battery-soc` | 储能 SOC 充放电日曲线（功率积分，含缺失与尖峰） | `datasets/battery-soc/` |
 | 2026-12-09 | `ev-charging-load` | 电动汽车充电负荷（居民小区无序慢充，含缺失与尖峰） | `datasets/ev-charging-load/` |
+| 2026-12-16 | `voltage-sag-events` | 电压暂降事件样本（一年事件列表，按起因分布，含缺失、单位错误与重复记录） | `datasets/voltage-sag-events/` |

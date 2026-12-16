@@ -12,5 +12,5 @@
 | 6 | `motor-start-current` | 电机启动电流波形 | done | 合成 |
 | 7 | `battery-soc` | 储能 SOC 充放电日曲线 | done | 合成 |
 | 8 | `ev-charging-load` | 电动汽车充电负荷 | done | 合成 |
-| 9 | `voltage-sag-events` | 电压暂降事件样本 | todo | 合成 |
+| 9 | `voltage-sag-events` | 电压暂降事件样本 | done | 合成 |
 | 10 | `temperature-load` | 气温-负荷相关样本 | todo | 合成，做回归 |
