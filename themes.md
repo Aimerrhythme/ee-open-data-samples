@@ -14,7 +14,7 @@
 | 8 | `ev-charging-load` | 电动汽车充电负荷 | done | 合成 |
 | 9 | `voltage-sag-events` | 电压暂降事件样本 | done | 合成 |
 | 10 | `temperature-load` | 气温-负荷相关样本 | done | 合成，做回归 |
-| 11 | `appliance-power-samples` | 家用电器用电特征样本 | todo | 合成，按有功、无功和功率因数区分设备 |
+| 11 | `appliance-power-samples` | 家用电器用电特征样本 | done | 合成，按有功、无功和功率因数区分设备 |
 | 12 | `smart-meter-energy-readings` | 智能电表累计电能读数 | todo | 合成，累计值差分与日用电量统计 |
 | 13 | `three-phase-unbalance` | 三相负荷不平衡样本 | todo | 合成，计算三相电压与电流不平衡度 |
 | 14 | `bearing-vibration-faults` | 电机轴承振动故障样本 | todo | 合成，正常与内圈、外圈故障的分类 |
