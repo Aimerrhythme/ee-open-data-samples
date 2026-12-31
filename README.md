@@ -1,5 +1,19 @@
 # ee-open-data-samples · 电气教学数据小样
 
+## English quick start
+
+Small synthetic datasets for power engineering. Each [data card](INDEX.md) explains the units, generation method, assumptions and suggested exercises. The linked notebooks contain the sample values and run without a separate file download.
+
+| Dataset | Measurement | Experiment | Output |
+| --- | --- | --- | --- |
+| [Current](datasets/harmonic-waveform/) | 1,280 samples at 6.4 kHz | [Measure THD](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) | [Plot](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) |
+| [Solar](datasets/pv-daily/) | 96 intervals per weather scenario | [Compare energy](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) | [Plot](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) |
+| [Load](datasets/load-daily/) | Three sectors, 15-minute intervals | [Fit a curve](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) | [Plot](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) |
+
+To use these CSVs directly, clone [EE Lab Toolkit](https://github.com/Aimerrhythme/ee-lab-toolkit/) alongside this repository. From the toolkit directory, run `python labs/run_labs.py --data ../ee-open-data-samples/datasets`. The [English guide](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/README.en.md) also covers MATLAB.
+
+## 中文使用说明
+
 小体量的**合成数据或公开许可数据**样本 + 清洗 / 画图脚本，供课程实验、课程设计起步使用。
 
 ## ⚠️ 免责与数据来源声明

@@ -37,3 +37,9 @@ df = pd.read_csv("datasets/harmonic-waveform/data.csv", parse_dates=["timestamp"
 df.iloc[:384].plot(x="timestamp", y="i_a")
 ```
 重新生成：`python scripts/harmonic-waveform_generate.py`；清洗、FFT 与出图：`python scripts/harmonic-waveform_plot.py`。
+
+## 配套实验
+
+[在 Colab 打开电流谐波实验](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) · [查看输出](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/01-harmonics.ipynb) · [THD 公式](https://github.com/Aimerrhythme/ee-cheatsheets/blob/main/sheets/thd.md) · [LC 滤波案例](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/lc-harmonic-filter)
+
+工具库的 [FFT 与 THD 分析器](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/fft-thd) 可直接读入本数据的 `timestamp,i_a` 两列。指定基波 50 Hz，统计第 2 至 7 次谐波，参考结果为 24.72%。试着分别移除第 3、5、7 次分量，比较剩余畸变率。

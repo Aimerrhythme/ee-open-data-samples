@@ -107,3 +107,9 @@ import pandas as pd
 df = pd.read_csv("datasets/pv-daily/data.csv", parse_dates=["timestamp"])
 df.plot(x="timestamp", y=["sunny_p_kw", "cloudy_p_kw", "overcast_p_kw"])
 ```
+
+## 配套实验
+
+[在 Colab 对比晴天、多云和阴天](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) · [查看输出](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/02-solar.ipynb) · [MPPT 仿真](https://github.com/Aimerrhythme/ee-sim-case-cards/tree/main/cases/pv-mppt-po)
+
+在 [光伏日特征工具](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/pv-daily-features) 中，依次选择 `sunny_p_kw`、`cloudy_p_kw` 和 `overcast_p_kw` 三列，额定功率设为 500 kW。把爬坡窗口从 15 分钟改为 60 分钟，观察日电量和最大爬坡率分别如何变化。

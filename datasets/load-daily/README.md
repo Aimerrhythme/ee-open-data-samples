@@ -84,3 +84,9 @@ import pandas as pd
 df = pd.read_csv("datasets/load-daily/data.csv", parse_dates=["timestamp"])
 df.plot(x="timestamp", y=["residential_p_kw", "commercial_p_kw", "industrial_p_kw"])
 ```
+
+## 配套实验
+
+[在 Colab 拟合居民负荷](https://colab.research.google.com/github/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) · [查看输出](https://github.com/Aimerrhythme/ee-lab-toolkit/blob/main/notebooks/03-load-fit.ipynb) · [负荷拟合工具](https://github.com/Aimerrhythme/ee-lab-toolkit/tree/main/tools/load-curve-dnn-fit)
+
+选择 `residential_p_kw`，比较五次多项式和单隐层网络的拟合误差。换成商业负荷后，比较全天 RMSE 和峰值时刻的误差。若要评价预测能力，可改用[全年温度与负荷样本](../temperature-load/)并按时间划分训练集与测试集。
